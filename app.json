@@ -1,0 +1,99 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1138113,
+    "appName": "WachiMusic",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "eliel",
+    "description": "Displays and controls Spotify playback from your phone"
+  },
+  "permissions": [
+    "data:os.device.info",
+    "device:os.local_storage",
+    "device:os.ble"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.0.0",
+      "target": "3.6.0",
+      "minVersion": "3.0.0"
+    }
+  },
+  "debug": false,
+  "targets": {
+    "active2-round": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/cola",
+            "page/playlists"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        },
+        "setting": {
+          "path": "setting/index"
+        }
+      },
+      "platforms": [
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 8913152
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 8913153
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 8913155
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 8913159
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 10092800
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 10092801
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 10092803
+        },
+        {
+          "st": "r",
+          "dw": 466,
+          "deviceSource": 10092807
+        }
+      ],
+      "designWidth": 466
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "WachiMusic"
+    },
+    "es-ES": {
+      "appName": "WachiMusic"
+    }
+  },
+  "defaultLanguage": "en-US"
+}

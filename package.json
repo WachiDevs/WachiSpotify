@@ -1,0 +1,13 @@
+{
+  "name": "musica-reloj",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App de música para Amazfit Active 2 (Round) - Zepp OS",
+  "dependencies": {
+    "@zeppos/zml": "^0.0.27",
+    "jpeg-js": "^0.4.4"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}
